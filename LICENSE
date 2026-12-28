@@ -1,99 +1,161 @@
-Лицензия на использование программы «Элимета»
+Лицензионное соглашение на использование пробной версии (бета) программы «Элимета»
 
 © 2026 Керхенрейдер Денис. Все права защищены.
 
-1. Что это
+1. Общие условия
 
-Элимета — платформа для создания и работы учётных программ. Она распространяется бесплатно, в виде готовых программ. Исходный код не передаётся.
+«Элимета» (далее — Платформа) — программная платформа для создания и работы бизнес-приложений и учётных систем.
 
-Скачивая, устанавливая или используя Элимету, вы соглашаетесь с этой лицензией.
+Правообладатель Платформы — Керхенрейдер Денис. Платформа предоставляется в форме готовых программ, без передачи исходного кода и исключительных прав на неё.
 
-2. Что ваше
+Соглашение действует для версий Платформы с номером меньше 1.0 (далее — пробная версия). Устанавливая или используя Платформу, пользователь принимает его условия. Если пользователь не согласен с условиями, устанавливать и использовать Платформу не следует.
 
-Конфигурации, которые вы создали на Элимете, их код, формы, отчёты и макеты, а также все данные и документы принадлежат вам. Владелец Элиметы прав на них не получает.
+2. Бесплатная лицензия
 
-3. Что можно
+Правообладатель предоставляет пользователю безвозмездную простую (неисключительную), непередаваемую лицензию на использование пробной версии на территории всех стран мира до 31 декабря 2027 года. Правообладатель может продлить этот срок.
 
-1. Использовать Элимету бесплатно, без ограничения срока, числа пользователей, баз и компьютеров — для себя, для учёбы и в работе организации.
-2. Продавать свои конфигурации, их установку, настройку и сопровождение. Вместе с ними можно передать клиенту Элимету в том виде, в котором она опубликована, без изменений, вместе с этой лицензией и без платы за саму платформу.
-3. Размещать свои конфигурации на своём сервере и брать с клиентов плату за работу в них.
-4. Копировать описание платформы и ссылаться на него с указанием источника.
+Пользователь вправе бесплатно:
 
-4. Чего нельзя без письменного разрешения владельца
+1. Скачивать официальные сборки, устанавливать и запускать их на своих компьютерах и серверах для целей, разрешённых этим соглашением. Число пользователей, баз и компьютеров не ограничено.
+2. Изучать Платформу, разрабатывать и проверять свои конфигурации, формы, документы, регистры, отчёты и другие объекты.
+3. Проводить испытания в организации на тестовых данных, создавать демонстрационные проекты и показывать их.
+4. Сообщать об ошибках, предлагать улучшения, создавать обучающие материалы, копировать описание Платформы с указанием источника и делиться ссылками на её официальные страницы.
+5. Распространять и продавать созданные им конфигурации отдельно от Платформы, соблюдая права третьих лиц. Передача конфигурации не даёт её получателю лицензию на Платформу.
 
-1. Продавать саму Элимету, сдавать её в аренду или брать плату за доступ к ней без своей конфигурации.
-2. Изменять программы Элиметы, снимать с них защиту, восстанавливать исходный код — кроме случаев, когда закон это прямо разрешает.
-3. Убирать или менять название, знак и указание на владельца.
-4. Выдавать Элимету за свою разработку или распространять под другим названием.
+3. Коммерческое использование
 
-5. Сторонние компоненты
+Бесплатная лицензия не даёт права вести на Платформе реальный учёт и другую хозяйственную деятельность, оказывать с её помощью услуги клиентам, внедрять Платформу за плату, предоставлять к ней платный доступ или размещать её в составе коммерческого сервиса.
 
-В состав Элиметы входят компоненты других авторов. Их список и тексты лицензий — в файле THIRD_PARTY_NOTICES.md. На эти компоненты действуют их лицензии; эта лицензия их не ограничивает.
+Всё это допускается только по отдельному соглашению с правообладателем. Стоимость и другие условия определяются этим соглашением.
 
-6. Без гарантий
+Разработчики вправе получать вознаграждение за свои конфигурации. Оплата конфигурации не заменяет лицензию на коммерческое использование Платформы.
 
-Элимета предоставляется «как есть». Версии с номером меньше 1.0 — пробные: в них возможны ошибки. Перед установкой и каждым обновлением делайте резервную копию данных.
+4. Ограничения
 
-Насколько это допускает закон, владелец не отвечает за потерю данных, перерыв в работе, упущенную выгоду и другие убытки от использования Элиметы или невозможности её использовать.
+Без отдельного письменного разрешения правообладателя запрещается:
 
-7. Прекращение
+1. Продавать, сдавать в аренду, перепродавать, сублицензировать или иным образом передавать права на Платформу третьим лицам.
+2. Распространять копии Платформы отдельно или в составе своих продуктов, конфигураций и услуг. Пользователям следует давать ссылку на официальный источник скачивания.
+3. Обходить или отключать защиту Платформы, изменять её программы или восстанавливать исходный код — кроме случаев, прямо разрешённых законом.
+4. Удалять указания на правообладателя, изменять название Платформы или выдавать её за свою разработку.
 
-При нарушении этой лицензии право использовать Элимету прекращается, если нарушение не устранено за 30 дней после уведомления. Ваши конфигурации и данные остаются вашими.
+Все права, прямо не предоставленные этим соглашением, остаются у правообладателя.
 
-Новая версия Элиметы может выйти с другой лицензией. На уже полученную версию действует та лицензия, с которой она получена.
+5. Конфигурации, данные и предложения
 
-8. Связь
+Права на созданные пользователем конфигурации, их код, формы, отчёты и макеты остаются у пользователя или другого законного правообладателя. Использование Платформы не передаёт эти права владельцу Платформы.
 
-Разрешения и вопросы: страница замечаний открытого репозитория Элиметы на GitHub: https://github.com/elimeta-kg/elimeta/issues
+Данные и документы пользователя не становятся собственностью правообладателя Платформы. Пользователь сам отвечает за законность их обработки и соблюдение прав третьих лиц.
+
+Соглашение не обязывает пользователя передавать правообладателю свои конфигурации, базы данных и коммерческую информацию.
+
+Присланные сообщения об ошибках и предложения по улучшению правообладатель вправе использовать в Платформе бесплатно.
+
+6. Сторонние компоненты
+
+В состав Платформы входят компоненты сторонних разработчиков. Их список и лицензии — в файле THIRD_PARTY_NOTICES.md. Права на них определяются их собственными лицензиями; это соглашение не ограничивает права, предоставленные этими лицензиями.
+
+7. Пробная версия и ответственность
+
+Пробная версия предназначена для испытаний и может содержать ошибки, в том числе с потерей данных. Она предоставляется «как есть», без обязательств по непрерывной работе, совместимости, исправлению ошибок и поддержке.
+
+Пользователь должен проводить испытания на отдельных тестовых базах и сам делать резервные копии.
+
+В пределах, допускаемых законом, правообладатель не несёт ответственности за потерю данных, перерывы в работе, упущенную выгоду и другие убытки, связанные с использованием Платформы. Соглашение не исключает ответственность, которую нельзя ограничить по закону.
+
+8. Срок действия и прекращение
+
+Лицензия прекращается по окончании срока, если он не продлён, либо при существенном нарушении соглашения, не устранённом за 30 дней после уведомления.
+
+После прекращения лицензии пользователь прекращает использование Платформы. Его права на конфигурации и данные сохраняются. Запускать законно полученную копию только для того, чтобы выгрузить и сохранить свои данные и конфигурации, можно и после прекращения лицензии, без ограничения срока.
+
+Новые версии могут распространяться на других условиях. Установка новой версии не продлевает срок прежней лицензии. Изменение лицензии не отменяет права, законно предоставленные на ранее полученную версию, в пределах её срока.
+
+9. Применимое право и связь
+
+К соглашению применяется законодательство Кыргызской Республики с учётом обязательных норм, действующих в отношении пользователя. Споры разрешаются в порядке, установленном законом.
+
+Вопросы о лицензировании: https://github.com/elimeta-kg/elimeta/issues
 
 ----------------------------------------------------------------------
 
-Elimeta Software License
+License Agreement for the Trial (Beta) Version of the Elimeta Software
 
 This is a translation. If it differs from the Russian text, the Russian text prevails.
 
 © 2026 Denis Kerkhenreider. All rights reserved.
 
-1. What this is
+1. General terms
 
-Elimeta is a platform for building and running business applications. It is distributed free of charge in compiled form. The source code is not provided.
+Elimeta (the "Platform") is a software platform for building and running business applications and accounting systems.
 
-By downloading, installing or using Elimeta you accept this license.
+The rights holder of the Platform is Denis Kerkhenreider. The Platform is provided as compiled programs, without transfer of the source code or of the exclusive rights to it.
 
-2. What is yours
+This agreement applies to versions of the Platform numbered below 1.0 (the "trial version"). By installing or using the Platform, the user accepts its terms. A user who does not agree with the terms should not install or use the Platform.
 
-The configurations you build on Elimeta, their code, forms, reports and templates, and all your data and documents belong to you. The owner of Elimeta acquires no rights to them.
+2. Free license
 
-3. What you may do
+The rights holder grants the user a royalty-free, simple (non-exclusive), non-transferable license to use the trial version in all countries of the world until 31 December 2027. The rights holder may extend this term.
 
-1. Use Elimeta free of charge, with no limit on time, users, databases or computers — privately, for education and in the work of an organization.
-2. Sell your configurations and their installation, setup and support. You may give your customer Elimeta together with them, exactly as published, unmodified, with this license and with no charge for the platform itself.
-3. Host your configurations on your own server and charge customers for working in them.
-4. Copy the platform documentation and refer to it, naming the source.
+The user may, free of charge:
 
-4. What you may not do without the owner's written permission
+1. Download official builds, install and run them on the user's own computers and servers for the purposes permitted by this agreement. The number of users, databases and computers is not limited.
+2. Study the Platform, develop and check the user's own configurations, forms, documents, registers, reports and other objects.
+3. Carry out trials in an organization on test data, create demonstration projects and show them.
+4. Report errors, suggest improvements, create training materials, copy the description of the Platform naming the source, and share links to its official pages.
+5. Distribute and sell configurations the user has created, separately from the Platform, respecting the rights of third parties. Transferring a configuration does not give its recipient a license to the Platform.
 
-1. Sell or rent Elimeta itself, or charge for access to it without a configuration of your own.
-2. Modify the Elimeta programs, circumvent their protection or reconstruct the source code, except where the law expressly allows it.
-3. Remove or change the name, the logo or the owner's notices.
-4. Present Elimeta as your own product or distribute it under another name.
+3. Commercial use
 
-5. Third-party components
+The free license does not give the right to keep real accounts or carry on other business activity on the Platform, to provide services to clients with it, to deploy the Platform for a fee, to provide paid access to it or to host it as part of a commercial service.
 
-Elimeta includes components by other authors. They are listed with their licenses in THIRD_PARTY_NOTICES.md. Those licenses apply to those components, and this license does not restrict them.
+All of this is allowed only under a separate agreement with the rights holder. The price and other terms are set by that agreement.
 
-6. No warranty
+Developers may receive payment for their configurations. Payment for a configuration does not replace a license for commercial use of the Platform.
 
-Elimeta is provided "as is". Versions below 1.0 are trial versions and may contain errors. Back up your data before installing and before every update.
+4. Restrictions
 
-To the extent permitted by law, the owner is not liable for loss of data, interruption of work, lost profit or other damages arising from the use of Elimeta or the inability to use it.
+Without separate written permission of the rights holder it is prohibited to:
 
-7. Termination
+1. Sell, rent, resell, sublicense or otherwise transfer rights to the Platform to third parties.
+2. Distribute copies of the Platform, separately or as part of the user's products, configurations and services. Users should be given a link to the official download source.
+3. Circumvent or disable the protection of the Platform, modify its programs or reconstruct the source code, except in cases expressly permitted by law.
+4. Remove notices of the rights holder, change the name of the Platform or present it as the user's own development.
 
-If you breach this license, your right to use Elimeta ends unless you remedy the breach within 30 days after notice. Your configurations and data remain yours.
+All rights not expressly granted by this agreement remain with the rights holder.
 
-A new version of Elimeta may be released under a different license. A version you have already received stays under the license it came with.
+5. Configurations, data and suggestions
 
-8. Contact
+Rights to the configurations created by the user, their code, forms, reports and templates remain with the user or another lawful rights holder. Use of the Platform does not transfer these rights to the owner of the Platform.
 
-Permissions and questions: the issues page of the public Elimeta repository on GitHub: https://github.com/elimeta-kg/elimeta/issues
+The user's data and documents do not become the property of the rights holder of the Platform. The user alone is responsible for the lawfulness of processing them and for respecting the rights of third parties.
+
+The agreement does not oblige the user to give the rights holder their configurations, databases or commercial information.
+
+The rights holder may use submitted error reports and suggestions for improvement in the Platform free of charge.
+
+6. Third-party components
+
+The Platform includes components of third-party developers. They and their licenses are listed in the file THIRD_PARTY_NOTICES.md. The rights to them are determined by their own licenses; this agreement does not restrict the rights granted by those licenses.
+
+7. Trial version and liability
+
+The trial version is intended for trials and may contain errors, including errors that cause loss of data. It is provided "as is", without any obligation of uninterrupted operation, compatibility, error correction or support.
+
+The user must carry out trials on separate test databases and make backups themselves.
+
+To the extent permitted by law, the rights holder is not liable for loss of data, interruption of work, lost profit or other damages connected with the use of the Platform. The agreement does not exclude liability that cannot be limited by law.
+
+8. Term and termination
+
+The license ends when the term expires, unless it is extended, or upon a material breach of the agreement that is not remedied within 30 days after notice.
+
+After the license ends the user stops using the Platform. The user's rights to configurations and data remain. Running a lawfully obtained copy solely in order to export and save one's own data and configurations is allowed after the license ends as well, without any time limit.
+
+New versions may be distributed under other terms. Installing a new version does not extend the term of the previous license. A change of the license does not revoke rights lawfully granted for a previously obtained version, within its term.
+
+9. Governing law and contact
+
+The agreement is governed by the law of the Kyrgyz Republic, taking into account the mandatory rules that apply to the user. Disputes are resolved in the manner established by law.
+
+Questions about licensing: https://github.com/elimeta-kg/elimeta/issues
