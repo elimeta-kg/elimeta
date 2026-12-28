@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Уязвимость
+    url: https://github.com/elimeta-kg/elimeta/security/advisories/new
+    about: Можно войти без пароля, увидеть или изменить чужие данные — сообщите закрыто, не здесь.
+  - name: Справка
+    url: https://github.com/elimeta-kg/elimeta/blob/main/docs/user-guide/index.md
+    about: Установка, быстрый старт, язык, отчёты, права.

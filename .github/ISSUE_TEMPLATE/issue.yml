@@ -1,0 +1,63 @@
+name: Замечание
+description: Ошибка, неудобство или предложение
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Замечание увидят все.** Не прикладывайте базы, пароли, ключи и данные клиентов. На снимках экрана закройте имена, суммы и адреса.
+        Если можно войти без пароля, увидеть или изменить чужие данные — сообщите закрыто: вкладка **Security**, кнопка **Report a vulnerability**.
+  - type: input
+    id: version
+    attributes:
+      label: Номер версии
+      description: В портале — в меню пользователя, в режиме работы — в меню «Сервис», на сервере — «erp-server -version».
+      placeholder: "Элимета 0.1.0, пробная · сборка 2026.12.28.0911"
+    validations:
+      required: true
+  - type: dropdown
+    id: place
+    attributes:
+      label: Где
+      options:
+        - Установка или обновление
+        - Портал и конструкторы
+        - Режим работы в браузере
+        - Программа для Windows
+        - Режим работы на телефоне
+        - Справка
+        - Другое
+    validations:
+      required: true
+  - type: dropdown
+    id: server
+    attributes:
+      label: Сервер
+      options:
+        - Windows
+        - Linux
+        - Не знаю
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Что делали
+      description: По шагам, чтобы можно было повторить. Лучше — на пустой конфигурации.
+      placeholder: |
+        1. Открыл(а) …
+        2. Нажал(а) …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Что ожидали
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Что получилось
+      description: Текст ошибки целиком, вместе с кодом, если он есть. Можно приложить снимок экрана.
+    validations:
+      required: true
