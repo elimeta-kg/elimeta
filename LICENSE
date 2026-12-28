@@ -1,50 +1,99 @@
-Denvod Freeware License
+Лицензия на использование программы «Элимета»
 
-Copyright (c) 2026 Denvod
-All rights reserved.
+© 2026 Керхенрейдер Денис. Все права защищены.
 
-1. General
+1. Что это
 
-This software is provided free of charge in compiled form only.
-The source code is not provided under this license and is not licensed for public use, copying, modification, or redistribution.
+Элимета — платформа для создания и работы учётных программ. Она распространяется бесплатно, в виде готовых программ. Исходный код не передаётся.
 
-2. Grant of rights
+Скачивая, устанавливая или используя Элимету, вы соглашаетесь с этой лицензией.
 
-Permission is granted to use the compiled version of the software free of charge for personal, educational, internal business, and evaluation purposes.
+2. Что ваше
 
-3. Restrictions
+Конфигурации, которые вы создали на Элимете, их код, формы, отчёты и макеты, а также все данные и документы принадлежат вам. Владелец Элиметы прав на них не получает.
 
-You may not:
+3. Что можно
 
-- copy, publish, sublicense, sell, rent, lease, or redistribute the software or its parts as a standalone product;
-- reverse engineer, decompile, disassemble, or otherwise attempt to derive the source code, except where such restriction is prohibited by applicable law;
-- modify, adapt, or create derivative works based on the software;
-- remove or alter copyright notices, branding, or license notices;
-- present the software as your own product.
+1. Использовать Элимету бесплатно, без ограничения срока, числа пользователей, баз и компьютеров — для себя, для учёбы и в работе организации.
+2. Продавать свои конфигурации, их установку, настройку и сопровождение. Вместе с ними можно передать клиенту Элимету в том виде, в котором она опубликована, без изменений, вместе с этой лицензией и без платы за саму платформу.
+3. Размещать свои конфигурации на своём сервере и брать с клиентов плату за работу в них.
+4. Копировать описание платформы и ссылаться на него с указанием источника.
 
-4. Commercial use
+4. Чего нельзя без письменного разрешения владельца
 
-Use of the compiled software inside an organization for internal business purposes is allowed free of charge.
-Resale, OEM distribution, white-label distribution, commercial hosting as a service for third parties, and redistribution as part of another commercial offering are not allowed without prior written permission from the copyright holder.
+1. Продавать саму Элимету, сдавать её в аренду или брать плату за доступ к ней без своей конфигурации.
+2. Изменять программы Элиметы, снимать с них защиту, восстанавливать исходный код — кроме случаев, когда закон это прямо разрешает.
+3. Убирать или менять название, знак и указание на владельца.
+4. Выдавать Элимету за свою разработку или распространять под другим названием.
 
-5. Ownership
+5. Сторонние компоненты
 
-The software is licensed, not sold.
-All intellectual property rights, including all rights to the source code, design, architecture, trademarks, and compiled binaries, remain the exclusive property of the copyright holder.
+В состав Элиметы входят компоненты других авторов. Их список и тексты лицензий — в файле THIRD_PARTY_NOTICES.md. На эти компоненты действуют их лицензии; эта лицензия их не ограничивает.
+
+6. Без гарантий
+
+Элимета предоставляется «как есть». Версии с номером меньше 1.0 — пробные: в них возможны ошибки. Перед установкой и каждым обновлением делайте резервную копию данных.
+
+Насколько это допускает закон, владелец не отвечает за потерю данных, перерыв в работе, упущенную выгоду и другие убытки от использования Элиметы или невозможности её использовать.
+
+7. Прекращение
+
+При нарушении этой лицензии право использовать Элимету прекращается, если нарушение не устранено за 30 дней после уведомления. Ваши конфигурации и данные остаются вашими.
+
+Новая версия Элиметы может выйти с другой лицензией. На уже полученную версию действует та лицензия, с которой она получена.
+
+8. Связь
+
+Разрешения и вопросы: страница замечаний открытого репозитория Элиметы на GitHub: https://github.com/elimeta-kg/elimeta/issues
+
+----------------------------------------------------------------------
+
+Elimeta Software License
+
+This is a translation. If it differs from the Russian text, the Russian text prevails.
+
+© 2026 Denis Kerkhenreider. All rights reserved.
+
+1. What this is
+
+Elimeta is a platform for building and running business applications. It is distributed free of charge in compiled form. The source code is not provided.
+
+By downloading, installing or using Elimeta you accept this license.
+
+2. What is yours
+
+The configurations you build on Elimeta, their code, forms, reports and templates, and all your data and documents belong to you. The owner of Elimeta acquires no rights to them.
+
+3. What you may do
+
+1. Use Elimeta free of charge, with no limit on time, users, databases or computers — privately, for education and in the work of an organization.
+2. Sell your configurations and their installation, setup and support. You may give your customer Elimeta together with them, exactly as published, unmodified, with this license and with no charge for the platform itself.
+3. Host your configurations on your own server and charge customers for working in them.
+4. Copy the platform documentation and refer to it, naming the source.
+
+4. What you may not do without the owner's written permission
+
+1. Sell or rent Elimeta itself, or charge for access to it without a configuration of your own.
+2. Modify the Elimeta programs, circumvent their protection or reconstruct the source code, except where the law expressly allows it.
+3. Remove or change the name, the logo or the owner's notices.
+4. Present Elimeta as your own product or distribute it under another name.
+
+5. Third-party components
+
+Elimeta includes components by other authors. They are listed with their licenses in THIRD_PARTY_NOTICES.md. Those licenses apply to those components, and this license does not restrict them.
 
 6. No warranty
 
-The software is provided "as is", without warranty of any kind, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, and non-infringement.
+Elimeta is provided "as is". Versions below 1.0 are trial versions and may contain errors. Back up your data before installing and before every update.
 
-7. Limitation of liability
+To the extent permitted by law, the owner is not liable for loss of data, interruption of work, lost profit or other damages arising from the use of Elimeta or the inability to use it.
 
-In no event shall the copyright holder be liable for any claim, damages, losses, or other liability arising from or related to the use or inability to use the software.
+7. Termination
 
-8. Termination
+If you breach this license, your right to use Elimeta ends unless you remedy the breach within 30 days after notice. Your configurations and data remain yours.
 
-This license terminates automatically if you violate its terms.
-Upon termination, you must stop using the software and delete all copies in your possession.
+A new version of Elimeta may be released under a different license. A version you have already received stays under the license it came with.
 
-9. Contact
+8. Contact
 
-For commercial licensing, redistribution, OEM, SaaS, or other special usage terms, contact the copyright holder.
+Permissions and questions: the issues page of the public Elimeta repository on GitHub: https://github.com/elimeta-kg/elimeta/issues
