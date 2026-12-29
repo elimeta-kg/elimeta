@@ -8,7 +8,7 @@
 
 Правообладатель Платформы — Керхенрейдер Денис. Платформа предоставляется в форме готовых программ, без передачи исходного кода и исключительных прав на неё.
 
-Соглашение действует для версий Платформы с номером меньше 1.0 (далее — пробная версия). Устанавливая или используя Платформу, пользователь принимает его условия. Если пользователь не согласен с условиями, устанавливать и использовать Платформу не следует.
+Соглашение распространяется только на сборки Платформы, с которыми правообладатель поставляет эту редакцию лицензии (далее — пробная версия). Устанавливая или используя Платформу, пользователь принимает его условия. Если пользователь не согласен с условиями, устанавливать и использовать Платформу не следует.
 
 2. Бесплатная лицензия
 
@@ -28,7 +28,7 @@
 
 Всё это допускается только по отдельному соглашению с правообладателем. Стоимость и другие условия определяются этим соглашением.
 
-Разработчики вправе получать вознаграждение за свои конфигурации. Оплата конфигурации не заменяет лицензию на коммерческое использование Платформы.
+Разработчик вправе создавать конфигурации и проверять их на тестовых данных, в том числе по заказу клиента и для последующей продажи, и получать за это вознаграждение. Это не считается коммерческим использованием Платформы. Вести реальный учёт в такой конфигурации клиент вправе только по отдельному соглашению с правообладателем. Оплата конфигурации его не заменяет.
 
 4. Ограничения
 
@@ -91,7 +91,7 @@ Elimeta (the "Platform") is a software platform for building and running busines
 
 The rights holder of the Platform is Denis Kerkhenreider. The Platform is provided as compiled programs, without transfer of the source code or of the exclusive rights to it.
 
-This agreement applies to versions of the Platform numbered below 1.0 (the "trial version"). By installing or using the Platform, the user accepts its terms. A user who does not agree with the terms should not install or use the Platform.
+This agreement applies only to the builds of the Platform with which the rights holder supplies this version of the license (the "trial version"). By installing or using the Platform, the user accepts its terms. A user who does not agree with the terms should not install or use the Platform.
 
 2. Free license
 
@@ -111,7 +111,7 @@ The free license does not give the right to keep real accounts or carry on other
 
 All of this is allowed only under a separate agreement with the rights holder. The price and other terms are set by that agreement.
 
-Developers may receive payment for their configurations. Payment for a configuration does not replace a license for commercial use of the Platform.
+A developer may create configurations and check them on test data, including to a client's order and for later sale, and receive payment for this. This is not considered commercial use of the Platform. The client may keep real accounts in such a configuration only under a separate agreement with the rights holder. Payment for the configuration does not replace that agreement.
 
 4. Restrictions
 
